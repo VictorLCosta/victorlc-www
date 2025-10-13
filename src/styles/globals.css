@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Medodica', monospace;
+}
+
+::selection {
+  background: var(--color-text-secondary);
+  color: var(--color-bg-primary);
+}
+
+code {
+  line-break: anywhere;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  display: flex;
+  overflow-x: hidden;
+  width: 100dvw;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+button.button {
+  background: none;
+  display: flex;
+  align-items: center;
+  box-shadow: none;
+  border: none;
+  font-size: 1rem;
+  padding: 0px 8px;
+  border-radius: 0px;
+  appearance: none;
+  font-weight: lighter;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--color-text-secondary);
+    color: var(--color-bg-primary);
+  }
+}

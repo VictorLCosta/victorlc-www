@@ -1,0 +1,13 @@
+@utility only-desktop {
+  display: none;
+  @media (min-width: 730px) {
+    display: flex;
+  }
+}
+
+@utility only-mobile {
+  display: flex;
+  @media (min-width: 730px) {
+    display: none;
+  }
+}

@@ -1,0 +1,7 @@
+@theme {
+  --font-dotgothic: 'DotGothic', monospace;
+
+  --color-bg-primary: #000;
+  --color-text-primary: #fff;
+  --color-text-secondary: #00ff00; /* electric green */
+}
